@@ -29,17 +29,18 @@
     "netlify-cli": "^27.16.1"
   },
   "overrides": {
-    "esbuild": "0.28.1",
-    "@opentelemetry/core": "2.8.0",
-    "@netlify/zip-it-and-ship-it": "16.5.1",
-    "glob": "14.0.2",
-    "minimatch": "11.0.1",
-    "netlify-cli": {
-      "toml": "5.0.1"
-    }
-  },
+  "esbuild": "0.28.1",
+  "@opentelemetry/core": "2.8.0",
+  "@netlify/zip-it-and-ship-it": "16.5.1",
+  "glob": "14.0.6",
+  "minimatch": "11.0.10",
+  "tar": "8.0.5",
+  "netlify-cli": {
+    "toml": "5.0.1"
+  }
+},
   "allowScripts": {
     "esbuild@0.28.1": true,
-    "netlify-cli@27.16.1": true
+    "netlify-cli@27.22.1": true
   }
 }
